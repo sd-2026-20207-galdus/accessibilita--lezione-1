@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="it">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cinema Lux</title>
+  <link rel="stylesheet" href="stile.css">
+</head>
+
+<body>
+
+  <header class="testata">
+    <h1 class="titolo">Cinema Lux</h1>
+    <p class="motto">Il cinema di quartiere, dal 1962</p>
+
+    <nav class="menu">
+      <a class="voce-menu" href="#programma">Programma</a>
+      <a class="voce-menu" href="#prezzi">Prezzi</a>
+      <a class="voce-menu" href="#newsletter">Newsletter</a>
+    </nav>
+
+  </header>
+
+  <main class="contenuto">
+
+    <h2 class="titolo-sezione" id="programma">In sala questa settimana</h2>
+
+    <section class="film">
+      <img class="locandina" src="img/punto-e-virgola.jpg" alt="Locandina di La vendetta del punto e virgola">
+      <div>
+        <h3 class="titolo-film">La vendetta del punto e virgola</h3>
+        <p class="trama">Un programmatore, un file di 4.000 righe e un errore che nessuno trova.</p>
+        <p class="orari">Orari: 18:30 e 21:00</p>
+      </div>
+    </section>
+
+    <section class="film">
+      <img class="locandina" src="img/ritorno-al-localhost.jpg" alt="Locandina di Ritorno al localhost">
+      <div>
+        <h3 class="titolo-film">Ritorno al localhost</h3>
+        <p class="trama">Sulla sua macchina funzionava. <strong>Ultimi giorni in sala.</strong></p>
+        <p class="orari">Orari: 20:00</p>
+      </div>
+    </section>
+
+    <h2 class="titolo-sezione">Prossimamente</h2>
+
+    <section class="film">
+      <img class="locandina" src="img/404-il-film.jpg" alt="Locandina di 404: il film">
+      <div>
+        <h3 class="titolo-film">404: il film</h3>
+        <p class="trama">Dal 14 novembre. Nessuno è mai riuscito a trovarlo.</p>
+      </div>
+    </section>
+
+    <h2 class="titolo-sezione" id="prezzi">Prezzi</h2>
+    <ul>
+      <li>Intero: 9 €</li>
+      <li>Ridotto, under 26 e over 65: 7 €</li>
+      <li>Il mercoledì: 5 € per tutti</li>
+    </ul>
+
+    <h2 class="titolo-sezione" id="newsletter">Newsletter</h2>
+    <p>Ogni lunedì il programma della settimana. Niente spam, promesso.</p>
+
+    <form action="#">
+
+      <div class="campo">
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="nome@esempio.it">
+      </div>
+      <div class="campo">
+        <input type="checkbox" id="privacy" name="privacy" required>
+        <label for="privacy">Ho letto l'informativa sulla privacy</label>
+      </div>
+      <button type="submit" class="bottone">Iscriviti</button>
+    </form>
+
+  </main>
+
+  <footer class="piede">
+    Cinema Lux · Via dei Byte 42, Milano · Tel. 02 0000 0000
+  </footer>
+
+</body>
+
+</html>
